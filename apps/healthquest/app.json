@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "HealthQuest",
+    "slug": "healthquest",
+    "version": "1.0.0",
+    "scheme": "healthquest",
+    "orientation": "portrait",
+    "backgroundColor": "#0b132b",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      ["./plugins/with-apple-health"],
+      ["./plugins/with-google-fit"]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "00000000-0000-0000-0000-000000000000"
+      }
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.healthquest.app"
+    },
+    "android": {
+      "package": "com.healthquest.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0b132b"
+      }
+    },
+    "assetBundlePatterns": ["**/*"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
